@@ -4,4 +4,4 @@ Images live in [`images/`](images/).
 
 ## License
 
-GPLv3.
+AGPL-3.0-or-later.
